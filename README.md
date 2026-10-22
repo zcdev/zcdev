@@ -5,17 +5,17 @@ Building thoughtful, user-friendly interfaces that are human-first.
 
 ### ✨ Featured Projects
 
-🎙️[**Voez AI**](https://voez.ai): **Next.js + Web Speech API + OpenAI API + ElevenLabs API** — Conversational AI-powered voice-driven interactive music listening experience.
+🤖 [**HyBridger**](https://hybridger.vercel.app): **Next.js + TypeScript + Contentful** (Lighthouse 100) — A demo marketing landing page powered by headless CMS with a scripted conversational chatbot.
 
 ✉️ [**MailComposer**](https://mailcomposer.vercel.app): **Next.js + TypeScript + MJML** (Lighthouse 100) — AI-powered email template generator ready for ESP upload.
-
-🤖 [**HyBridger**](https://hybridger.vercel.app): **Next.js + TypeScript + Contentful** (Lighthouse 100) — A demo marketing landing page powered by headless CMS with a scripted conversational chatbot.
 
 🚚 [**Food Truck Tracker**](food-truck-tracker-app.vercel.app): **Next.js + TypeScript** (Lighthouse 100) — A demo web app simulating real-time food truck tracking, discovering, and exploring.
 
 🪐 [**Palaxy**](https://palaxy.app): **Next.js + TypeScript + Framer Motion** (Lighthouse 100) — A personality exploratory web app to find your cosmic pals.
 
 🍪 [**Who Ate the Cookie**](https://whoatethecookie.fun): **Next.js + ElevenLabs API** (Lighthouse 100) — A text-to-speech quirky detective mini-game via interactive storytelling.
+
+🎙️[**Voez AI**](https://voez.ai): **Next.js + Web Speech API + OpenAI API + ElevenLabs API** — Conversational AI-powered voice-driven interactive music listening experience.
 
 🇺🇸 [**GeoVibe**](https://geovibe.vercel.app): **React.js** (Lighthouse 100) — An accessible web app presenting visualized state-by-state geodemographic stats.
 
