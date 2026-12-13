@@ -5,6 +5,8 @@ Building thoughtful, user-friendly interfaces that are human-first.
 
 ### ✨ Featured Projects
 
+🔧 [**TinkerBot**](https://tinkerbot-games.vercel.app): **Next.js + TypeScript + Sanity** — A fictional EdTech gaming platform featuring original educational game concepts for kids, built with Next.js and Sanity CMS.
+
 🤖 [**HyBridger**](https://hybridger.vercel.app): **Next.js + TypeScript + Contentful** (Lighthouse 100) — A demo marketing landing page powered by headless CMS with a scripted conversational chatbot.
 
 ✉️ [**MailComposer**](https://mailcomposer.vercel.app): **Next.js + TypeScript + MJML** (Lighthouse 100) — AI-powered email template generator ready for ESP upload.
